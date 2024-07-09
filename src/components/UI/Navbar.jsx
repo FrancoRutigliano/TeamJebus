@@ -19,7 +19,7 @@ export default function Navbar() {
       <header className="absolute inset-x-0 top-0 z-50">
         {/* Navbar */}
         <nav
-          className="bg-black text-white flex items-center justify-between p-8 lg:px-16"
+          className="bg-black opacity-70 text-white flex items-center justify-between p-8 lg:px-16"
           aria-label="Global"
         >
           <div className="flex  order-1">
