@@ -1,14 +1,15 @@
 import { useState } from "react";
 import { Dialog, DialogPanel } from "@headlessui/react";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
+import { Link } from "react-scroll";
 
 const navigation = [
-  { name: "Home", href: "/home" },
-  { name: "Nosotros", href: "/nosotros" },
-  { name: "Preguntas", href: "/preguntas" },
-  { name: "Locación", href: "/locacion" },
-  { name: "Horarios", href: "/horarios" },
-  { name: "Contacto", href: "/contacto" },
+  { name: "Home", href: "home" },
+  { name: "Nosotros", href: "nosotros" },
+  { name: "Preguntas", href: "preguntas" },
+  { name: "Locación", href: "locacion" },
+  { name: "Horarios", href: "locacion" },
+  { name: "Contacto", href: "contacto" },
 ];
 
 export default function Navbar() {
@@ -47,13 +48,15 @@ export default function Navbar() {
           {/* Map for navigation */}
           <div className="hidden lg:flex lg:gap-x-12">
             {navigation.map((item) => (
-              <a
+              <Link
+                smooth={true}
+                duration={500}
                 key={item.name}
-                href={item.href}
-                className=" text-xl font-semibold leading-6 text-[--text]"
+                to={item.href}
+                className="cursor-pointer text-xl font-semibold leading-6 text-[--text]"
               >
                 {item.name}
-              </a>
+              </Link>
             ))}
           </div>
         </nav>
@@ -87,13 +90,15 @@ export default function Navbar() {
               <div className="-my-6 divide-y divide-gray-500/10">
                 <div className="space-y-2 py-6">
                   {navigation.map((item) => (
-                    <a
+                    <Link
+                      smooth={true}
+                      duration={500}
                       key={item.name}
                       href={item.href}
                       className="-mx-3 block rounded-lg px-3 py-4 text-base font-semibold leading-7 text-[--text] hover:bg-gray-50"
                     >
                       {item.name}
-                    </a>
+                    </Link>
                   ))}
                 </div>
               </div>
