@@ -1,30 +1,21 @@
 import AboutMe from "./components/AboutMe";
+import Contact from "./components/Contact";
 import Faq from "./components/Faq";
 import Header from "./components/Header";
 import Localization from "./components/Localization";
 import Sidebar from "./components/UI/Sidebar";
+import Space1 from "./components/UI/Space1";
+import Space2 from "./components/UI/Space2";
 function App() {
   return (
     <>
       <Header />
       <AboutMe />
       <Faq />
-      {/* <div className="">
-        <img
-          className="absolute h-full w-full object-cover md:object-center"
-          src="img/space1.jpg"
-          alt="imagen de separacion 1"
-        ></img>
-      </div> */}
-      
+      <Space1 />
       <Localization />
-      <div className="">
-        <img
-          className="absolute h-full w-full object-cover md:object-center"
-          src="img/space2.jpg"
-          alt="imagen de separacion 2"
-        ></img>
-      </div>
+      <Space2 />
+      <Contact/>
       <div className="text-white bg-red-600 rounded-tl-2xl rounded-bl-2xl px-2 py-6 flex flex-col justify-center fixed right-0 top-80">
         <Sidebar />
       </div>
