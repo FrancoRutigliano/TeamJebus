@@ -20,15 +20,15 @@ export default function Navbar() {
       <header className="absolute inset-x-0 top-0 z-50">
         {/* Navbar */}
         <nav
-          className="bg-black opacity-70 text-white flex items-center justify-between p-8 lg:px-16"
+          className="bg-black opacity-70 text-white flex items-center justify-between gap-4 p-4 lg:px-16"
           aria-label="Global"
         >
-          <div className="flex  order-1">
-            <a to="/" className="-m-1.5 p-1.5">
+          <div className="flex lg:order-1">
+            <a to="/">
               <span className="sr-only">Team Jebus Jiu-Jitsu</span>
               <img
-                className="h-12 w-auto"
-                src="/jiujitsu-logo.svg"
+                className="h-20 w-auto"
+                src="/img/logojebus.png"
                 alt="Team Jebus Jiu-Jitsu logo"
               />
             </a>
@@ -53,7 +53,7 @@ export default function Navbar() {
                 duration={500}
                 key={item.name}
                 to={item.href}
-                className="cursor-pointer text-xl font-semibold leading-6 text-[--text]"
+                className="cursor-pointer text-lg font-semibold text-[--text]"
               >
                 {item.name}
               </Link>
@@ -94,8 +94,8 @@ export default function Navbar() {
                       smooth={true}
                       duration={500}
                       key={item.name}
-                      href={item.href}
-                      className="-mx-3 block rounded-lg px-3 py-4 text-base font-semibold leading-7 text-[--text] hover:bg-gray-50"
+                      to={item.href}
+                      className="-mx-3 block rounded-lg px-3 py-4 text-base font-semibold text-[--text] hover:bg-gray-50 hover:text-black"
                     >
                       {item.name}
                     </Link>
