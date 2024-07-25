@@ -1,4 +1,5 @@
 import { Element } from "react-scroll";
+import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 
 export default function Localization() {
   return (
@@ -46,13 +47,22 @@ export default function Localization() {
               </p>
             </div>
             <div>
-              <img
-                alt="imagen de fondo hero"
-                src="/img/mapa.png"
-                className="h-full w-full object-cover md:object-center"
-                width={400}
-                height={400}
-              />
+              <MapContainer
+                center={[-34.421458956474886, -58.58504846399042]}
+                zoom={13}
+                style={{ height: "600px", width: "100%" }}
+              >
+                <TileLayer
+                  url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+                  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                />
+                <Marker position={[-34.421458956474886, -58.58504846399042]}>
+                  <Popup>
+                    José Manuel Estrada 647, Tigre, Provincia de Buenos Aires,
+                    Argentina
+                  </Popup>
+                </Marker>
+              </MapContainer>
             </div>
           </div>
         </div>
