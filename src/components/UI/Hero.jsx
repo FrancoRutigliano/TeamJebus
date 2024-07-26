@@ -1,4 +1,4 @@
-import { Element } from "react-scroll";
+import { Element, Link } from "react-scroll";
 
 export default function Hero() {
   return (
@@ -26,13 +26,15 @@ export default function Hero() {
                 vez creíste posible.
               </p>
             </div>
-            <button
-              type="submit"
-              className="flex gap-2 rounded-full border-2 border-red-600 mt-4 px-3 py-2 text-sm font-bold text-white shadow-sm hover:bg-white hover:text-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700"
+            <Link
+              smooth={true}
+              duration={500}
+              to="contacto"
+              className="flex w-fit cursor-pointer gap-2 rounded-full border-2 border-red-600 mt-4 px-3 py-2 text-sm font-bold text-white shadow-sm hover:bg-white hover:text-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700 transition ease-in-out delay-150"
             >
               UNITE AHORA
               <img src="/icons/rightarrow.svg" width={20} height={20}></img>
-            </button>
+            </Link>
           </div>
         </div>
       </div>

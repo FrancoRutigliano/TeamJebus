@@ -14,10 +14,12 @@ export default function Contact() {
               </label>
               <div>
                 <input
+                  id="name"
                   className="mt-2 italic text-md font-bold w-full p-2 md:pl-8 rounded bg-white placeholder-red-600 text-red-600 outline-none"
                   type="text"
                   placeholder="INGRESA TU NOMBRE"
                   required
+                  autoComplete="off"
                 />
               </div>
             </div>
@@ -30,10 +32,12 @@ export default function Contact() {
               </label>
               <div>
                 <input
+                  id="email"
                   className="mt-2 italic text-md font-bold w-full p-2 md:pl-8 rounded bg-white placeholder-red-600 text-red-600 outline-none"
                   type="email"
                   placeholder="INGRESA TU EMAIL"
                   required
+                  autoComplete="off"
                 />
               </div>
             </div>
@@ -46,6 +50,7 @@ export default function Contact() {
               </label>
               <div>
                 <input
+                  id="asunto"
                   className="mt-2 italic text-md font-bold w-full p-2 md:pl-8 rounded bg-white placeholder-red-600 text-red-600 outline-none"
                   type="text"
                   placeholder="INGRESA EL ASUNTO"
@@ -54,11 +59,15 @@ export default function Contact() {
               </div>
             </div>
             <div>
-              <label htmlFor="name" className="block font-semibold italic pl-2">
+              <label
+                htmlFor="mensaje"
+                className="block font-semibold italic pl-2"
+              >
                 MENSAJE
               </label>
               <div>
                 <textarea
+                  id="mensaje"
                   className="mt-2 italic text-md font-bold w-full p-4 rounded bg-white placeholder-red-600 text-red-600 outline-none h-28"
                   placeholder=""
                   required
@@ -68,7 +77,7 @@ export default function Contact() {
           </div>
           <div className="mt-6 flex justify-end">
             <button
-              className="bg-black text-white  hover:bg-white hover:text-red-600 font-semibold py-2 px-8 rounded"
+              className="bg-black text-white transition ease-in-out delay-150 hover:bg-white hover:text-red-600 font-semibold py-2 px-8 rounded"
               type="submit"
             >
               ENVIAR
