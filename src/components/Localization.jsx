@@ -1,13 +1,17 @@
 import { Element } from "react-scroll";
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
-import L from "leaflet";
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
 
-// Necesitas configurar el icono por defecto de Leaflet
-delete L.Icon.Default.prototype._getIconUrl;
-L.Icon.Default.mergeOptions({
-  iconRetinaUrl: '/icons/marker-icon-2x.png',
+// Icono personalizado de Leaflet
+const customIcon = new L.Icon({
   iconUrl: '/icons/marker-icon.png',
+  iconRetinaUrl: '/icons/marker-icon-2x.png',
   shadowUrl: '/icons/marker-shadow.png',
+  iconSize: [25, 41],
+  iconAnchor: [12, 41],
+  popupAnchor: [1, -34],
+  shadowSize: [41, 41]
 });
 
 export default function Localization() {
@@ -65,7 +69,9 @@ export default function Localization() {
                   url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
                   attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
                 />
-                <Marker position={[-34.421458956474886, -58.58504846399042]}>
+                <Marker position={[-34.421458956474886, -58.58504846399042]}
+                icon={customIcon}
+                >
                   <Popup>
                     José Manuel Estrada 647, Tigre, Provincia de Buenos Aires,
                     Argentina
