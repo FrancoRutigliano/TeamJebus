@@ -46,7 +46,7 @@ export default function Localization() {
                 ¡Te invitamos a probar una clase gratuita en cualquier momento!
               </p>
             </div>
-            <div>
+            <div className="relative">
               <MapContainer
                 center={[-34.421458956474886, -58.58504846399042]}
                 zoom={13}
