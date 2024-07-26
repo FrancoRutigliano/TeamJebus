@@ -1,5 +1,14 @@
 import { Element } from "react-scroll";
 import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
+import L from "leaflet";
+
+// Necesitas configurar el icono por defecto de Leaflet
+delete L.Icon.Default.prototype._getIconUrl;
+L.Icon.Default.mergeOptions({
+  iconRetinaUrl: "leaflet/dist/images/marker-icon-2x.png",
+  iconUrl: "leaflet/dist/images/marker-icon.png",
+  shadowUrl: "leaflet/dist/images/marker-shadow.png",
+});
 
 export default function Localization() {
   return (
