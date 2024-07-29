@@ -1,7 +1,7 @@
 
 export default function Footer() {
   return (
-    <div className="bg-black mx-auto max-w-7xl grid gap-y-6 px-14 pt-16">
+    <div className="bg-black mx-auto max-w-full grid gap-y-6 px-14 pt-16">
         <div className="text-white">
             <p className="text-xs">
                 Todos los derechos de propiedad sobre las fotograías y textos contenidos en este sitio web son de titularidad exclusiva de Team Jebus y sus administradores. Se prohibe expresamente la reproducción, distribución, comunicación pública, transformación, y cualquier otra forma de explotación, total o parcial, de dichos contenidos sin el previo consentimiento por escrito de Team Jebus y sus administradores.
