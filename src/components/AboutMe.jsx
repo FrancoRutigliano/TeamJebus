@@ -6,11 +6,11 @@ export default function AboutMe() {
       <div className="relative isolate overflow-hidden bg-gray-900 py-40">
         <img
           alt="imagen de fondo seccion nosotros"
-          src="/img/imagen-nosotros.jpg"
-          className="absolute inset-0 -z-10 h-full w-full object-cover md:object-center opacity-70"
+          src="/img/fondos/PRUEBAS WEB JEBUS 1-06.jpg"
+          className="absolute inset-0 -z-10 h-full w-full object-cover md:object-center"
         />
         <div className="mx-auto max-w-7xl px-8">
-          <div className="mx-auto max-w-md pl-12 lg:mx-0">
+          <div className="mx-auto max-w-md lg:pl-12 lg:mx-0">
             <div className="lg:mx-auto flex flex-col justify-start">
               <h2 className="text-xl lg:text-2xl italic font-semibold text-white">
                 NOSOTROS
