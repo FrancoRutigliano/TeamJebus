@@ -3,14 +3,14 @@ import { Element, Link } from "react-scroll";
 export default function Hero() {
   return (
     <Element name="home">
-      <div className="relative isolate overflow-hidden bg-gray-900 py-40">
+      <div className="relative isolate overflow-hidden bg-gray-900 py-48">
         <img
           alt="imagen de fondo hero"
-          src="/img/imagen-hero.jpg"
-          className="absolute inset-0 -z-10 h-full w-full object-cover md:object-center opacity-70"
+          src="/img/fondos/PRUEBAS WEB JEBUS 1-05.jpg"
+          className="absolute inset-0 -z-10 h-full w-full object-cover md:object-center"
         />
         <div className="mx-auto max-w-7xl px-8">
-          <div className="mx-auto max-w-lg pl-12 lg:mx-0">
+          <div className="mx-auto max-w-lg lg:pl-12 lg:mx-0">
             <div className="lg:mx-auto flex flex-col justify-start">
               <p className="text-sm lg:text-xl italic font-normal text-white">
                 PREPARATE PARA
