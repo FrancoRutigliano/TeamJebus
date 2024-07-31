@@ -12,14 +12,14 @@ export default function Hero() {
         <div className="mx-auto max-w-7xl px-8">
           <div className="mx-auto max-w-lg lg:pl-12 lg:mx-0">
             <div className="lg:mx-auto flex flex-col justify-start">
-              <p className="text-sm lg:text-xl italic font-normal text-white">
+              <p className="pl-2 title text-xl italic font-extralight text-white">
                 PREPARATE PARA
               </p>
-              <h1 className="text-3xl lg:text-7xl italic font-bold text-white">
+              <h1 className="title text-7xl italic font-medium text-white">
                 CONQUISTAR
                 <br /> TUS LÍMITES
               </h1>
-              <p className="mt-4 text-sm lg:text-md leading-6 font-normal text-white">
+              <p className="text-sm lg:text-md leading-6 font-normal text-white">
                 Descubrí tu verdadero potencial. Cada entrenamiento es una
                 oportunidad para superarte, aprender y crecer. Unite a esta
                 familia, y lleva tu cuerpo y mente, más allá de lo que alguna

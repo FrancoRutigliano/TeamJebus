@@ -5,7 +5,7 @@ export default function Faq() {
     <Element name="preguntas">
       <div className="bg-black mx-auto px-8 py-12">
         <div className="mx-auto max-w-7xl lg:pl-12 px-8">
-          <h2 className="text-xl lg:text-2xl italic font-semibold text-white text-center lg:text-start">
+          <h2 className="title text-4xl italic font-medium text-white text-center lg:text-start">
             PREGUNTAS FREQUENTES
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-8 mt-8 text-center lg:text-start">

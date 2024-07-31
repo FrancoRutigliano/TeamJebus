@@ -16,7 +16,7 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <div className="">
+    <div className="title">
       <header className="absolute inset-x-0 top-0 z-50">
         {/* Navbar */}
         <nav
@@ -46,14 +46,14 @@ export default function Navbar() {
             </button>
           </div>
           {/* Map for navigation */}
-          <div className="hidden lg:flex lg:gap-x-12">
+          <div className="hidden lg:flex lg:gap-x-24">
             {navigation.map((item) => (
               <Link
                 smooth={true}
                 duration={500}
                 key={item.name}
                 to={item.href}
-                className="cursor-pointer text-lg font-semibold text-[--text]"
+                className="cursor-pointer text-lg font-medium text-[--text]"
               >
                 {item.name}
               </Link>
@@ -95,7 +95,7 @@ export default function Navbar() {
                       duration={500}
                       key={item.name}
                       to={item.href}
-                      className="-mx-3 block rounded-lg px-3 py-4 text-base font-semibold text-[--text] hover:bg-gray-50 hover:text-black"
+                      className="title -mx-3 block rounded-lg px-3 py-4 text-base font-medium text-[--text] hover:bg-gray-50 hover:text-black"
                     >
                       {item.name}
                     </Link>
