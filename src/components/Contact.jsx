@@ -67,11 +67,11 @@ export default function Contact() {
           onSubmit={handleSubmit}
           className="text-white w-full max-w-7xl p-8 rounded-lg"
         >
-          <h4 className="text-4xl italic font-semibold mb-6">Contacto</h4>
+          <h4 className="title text-4xl italic font-medium mb-6">Contacto</h4>
           {/* Formulario de contacto */}
           <div className="grid gap-4">
             <div>
-              <label htmlFor="name" className="block font-semibold italic pl-2">
+              <label htmlFor="name" className="block font-semibold pl-2">
                 NOMBRE
               </label>
               <div>
@@ -91,7 +91,7 @@ export default function Contact() {
             <div>
               <label
                 htmlFor="email"
-                className="block font-semibold italic pl-2"
+                className="block font-semibold pl-2"
               >
                 EMAIL
               </label>
@@ -112,7 +112,7 @@ export default function Contact() {
             <div>
               <label
                 htmlFor="asunto"
-                className="block font-semibold italic pl-2"
+                className="block font-semibold pl-2"
               >
                 ASUNTO
               </label>
@@ -129,7 +129,7 @@ export default function Contact() {
             <div>
               <label
                 htmlFor="mensaje"
-                className="block font-semibold italic pl-2"
+                className="block font-semibold pl-2"
               >
                 MENSAJE
               </label>

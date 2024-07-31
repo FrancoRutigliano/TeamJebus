@@ -12,7 +12,7 @@ export default function AboutMe() {
         <div className="mx-auto max-w-7xl px-8">
           <div className="mx-auto max-w-md lg:pl-12 lg:mx-0">
             <div className="lg:mx-auto flex flex-col justify-start">
-              <h2 className="text-xl lg:text-2xl italic font-semibold text-white">
+              <h2 className="title text-4xl italic font-medium text-white">
                 NOSOTROS
               </h2>
               <p className="mt-4 text-sm lg:text-md leading-2 font-semibold text-white">

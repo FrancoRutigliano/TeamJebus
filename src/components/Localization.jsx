@@ -21,14 +21,14 @@ export default function Localization() {
         <div className="mx-auto lg:mx-0 px-8">
           <div className="mx-auto grid grid-cols-1 lg:grid-cols-2">
             <div className="max-w-1xl bg-black p-12 flex flex-col justify-center">
-              <h3 className="text-xl lg:text-2xl italic font-semibold text-white">
+              <h3 className="title text-4xl italic font-medium text-white">
                 LOCACIÓN
               </h3>
               <p className="mt-4 text-sm lg:text-md leading-6 font-semibold text-white">
                 José Manuel Estrada 647, Tigre, Provincia de Buenos Aires,
                 Argentina
               </p>
-              <h3 className="text-xl mt-4 mb-4 lg:text-2xl italic font-semibold text-white">
+              <h3 className="title text-4xl mt-4 mb-4 italic font-medium text-white">
                 HORARIOS
               </h3>
               <p className="text-sm lg:text-md leading-6 font-bold text-white">
