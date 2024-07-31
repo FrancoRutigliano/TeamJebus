@@ -17,7 +17,7 @@ export default function Footer() {
             <div className="flex items-center justify-center">
                 <img
                 className="h-20 w-auto"
-                src="/img/logojebus.png"
+                src="/img/logo-navbar.png"
                 alt="Team Jebus Jiu-Jitsu logo"
                 ></img>
             </div>
