@@ -28,7 +28,7 @@ export default function Navbar() {
               <span className="sr-only">Team Jebus Jiu-Jitsu</span>
               <img
                 className="h-20 w-auto"
-                src="/img/logojebus.png"
+                src="/img/logo-navbar.png"
                 alt="Team Jebus Jiu-Jitsu logo"
               />
             </a>
@@ -72,8 +72,8 @@ export default function Navbar() {
               <a to="/" className="-m-1.5 p-1.5">
                 <span className="sr-only">Team Jebus Jiu-Jitsu</span>
                 <img
-                  className="h-12 w-auto"
-                  src="/jiujitsu-logo.svg"
+                  className="h-16 w-auto"
+                  src="/img/logo-navbar.png"
                   alt="Team Jebus Jiu-Jitsu logo"
                 />
               </a>
