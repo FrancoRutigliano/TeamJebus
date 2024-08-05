@@ -3,7 +3,7 @@ import { Element, Link } from "react-scroll";
 export default function Hero() {
   return (
     <Element name="home">
-      <div className="relative isolate overflow-hidden bg-gray-900 py-48">
+      <div className="relative isolate overflow-hidden py-48">
         <img
           alt="imagen de fondo hero"
           src="/img/fondos/PRUEBAS WEB JEBUS 1-05.jpg"

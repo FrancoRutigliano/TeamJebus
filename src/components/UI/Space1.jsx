@@ -1,6 +1,6 @@
 export default function Space1() {
   return (
-    <div className="relative isolate h-screen overflow-hidden bg-gray-900 py-40">
+    <div className="relative isolate h-screen overflow-hidden py-40">
       <img
         alt="imagen de separacion"
         src="/img/space1.jpg"

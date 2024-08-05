@@ -3,7 +3,7 @@ import { Element } from "react-scroll";
 export default function AboutMe() {
   return (
     <Element name="nosotros">
-      <div className="relative isolate overflow-hidden bg-gray-900 py-40">
+      <div className="relative isolate overflow-hidden py-40">
         <img
           alt="imagen de fondo seccion nosotros"
           src="/img/fondos/PRUEBAS WEB JEBUS 1-06.jpg"
