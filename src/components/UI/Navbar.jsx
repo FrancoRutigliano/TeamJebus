@@ -15,6 +15,10 @@ const navigation = [
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
+  const handleClick = () => {
+    setMobileMenuOpen(false);
+  };
+
   return (
     <div className="title">
       <header className="absolute inset-x-0 top-0 z-50">
@@ -91,6 +95,7 @@ export default function Navbar() {
                 <div className="space-y-2 py-6">
                   {navigation.map((item) => (
                     <Link
+                      onClick={handleClick}
                       smooth={true}
                       duration={500}
                       key={item.name}
