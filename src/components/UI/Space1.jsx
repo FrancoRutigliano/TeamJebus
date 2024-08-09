@@ -2,7 +2,7 @@ export default function Space1() {
   return (
     <div className="relative isolate h-screen overflow-hidden py-40">
       <img
-        alt="imagen de separacion"
+        alt="imagen de separacion 1"
         src="/img/space1.jpg"
         className="absolute inset-0 -z-10 h-full w-full object-cover md:object-center"
       />
