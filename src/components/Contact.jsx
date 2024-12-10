@@ -6,7 +6,7 @@ export default function Contact() {
     name: "",
     email: "",
     message: "",
-    access_key: "eebdf8f0-ccd8-4ba7-91e9-c49e825e6972", // Reemplaza con tu access_key
+    access_key: "5df8e743-d6be-4af8-94a5-1c79c390e846", // Reemplaza con tu access_key
     botcheck: "",
   });
   const [result, setResult] = useState("");
@@ -54,7 +54,7 @@ export default function Contact() {
       name: "",
       email: "",
       message: "",
-      access_key: "eebdf8f0-ccd8-4ba7-91e9-c49e825e6972",
+      access_key: "5df8e743-d6be-4af8-94a5-1c79c390e846",
       botcheck: "",
     });
     setIsSubmitted(false);
